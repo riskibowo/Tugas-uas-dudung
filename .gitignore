@@ -1,0 +1,22 @@
+# Kredensial & File Sensitif
+Backend/.env
+create_db.php
+check_user.php
+
+# CodeIgniter 4 vendor & file dinamis
+Backend/vendor/
+Backend/writable/cache/*
+Backend/writable/debugbar/*
+Backend/writable/session/*
+Backend/writable/uploads/*
+!Backend/writable/cache/.gitkeep
+!Backend/writable/debugbar/.gitkeep
+!Backend/writable/session/.gitkeep
+!Backend/writable/uploads/.gitkeep
+
+# Konfigurasi IDE & Sistem Operasi
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
